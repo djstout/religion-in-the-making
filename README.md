@@ -11,7 +11,8 @@
 
 <p align="center">
   <a href="https://github.com/djstout/religion-in-the-making/releases/latest/download/Religion.in.the.Making.epub"><b>Anamnesis Edition EPUB</b></a> ·
-  <a href="https://github.com/djstout/religion-in-the-making/releases/latest/download/Religion.in.the.Making.pdf"><b>Anamnesis Edition PDF</b></a><br>
+  <a href="https://github.com/djstout/religion-in-the-making/releases/latest/download/Religion.in.the.Making.pdf"><b>Anamnesis Edition PDF</b></a> ·
+  <a href="https://github.com/djstout/religion-in-the-making/releases/latest/download/Religion.in.the.Making.mobi"><b>Kindle MOBI</b></a><br>
   <a href="https://archive.org/download/religioninmaking00whit/religioninmaking00whit.pdf">Original book (PDF)</a> ·
   <a href="https://github.com/djstout/religion-in-the-making/releases">All releases</a>
 </p>
@@ -34,6 +35,7 @@ comfortably on a phone or e-reader, or print it. It is a companion to the series
 |---|---|
 | [**EPUB**](https://github.com/djstout/religion-in-the-making/releases/latest/download/Religion.in.the.Making.epub) | For a phone, tablet or e-reader: Apple Books, KOReader, Kobo, Moon+ Reader, ReadEra, Thorium and others. This is the edition at its best: the Contents and notes are links. |
 | [**PDF**](https://github.com/djstout/religion-in-the-making/releases/latest/download/Religion.in.the.Making.pdf) | For a computer, or for printing: 78 pages at 6 × 9 inches, with every link working. |
+| [**MOBI**](https://github.com/djstout/religion-in-the-making/releases/latest/download/Religion.in.the.Making.mobi) | For a Kindle: its web browser downloads this file straight to the Kindle (a Kindle's browser will not download an EPUB). It reads like the EPUB, with the same links and notes. |
 
 ### The original book
 
